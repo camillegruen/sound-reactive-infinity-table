@@ -2,7 +2,7 @@
 
 A coffee table with an infinity mirror built into the base. An addressable LED
 loop sits between a mirror and a two-way mirrored pane, so the lights appear to
-recede into a tunnel — and the whole thing reacts to sound in the room.
+recede into a tunnel, and the whole thing reacts to sound in the room.
 
 ![The finished table with the Lego Millennium Falcon on top](images/falcon2.png)
 
